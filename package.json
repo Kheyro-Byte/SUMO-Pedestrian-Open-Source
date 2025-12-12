@@ -1,0 +1,10 @@
+{
+  "name": "com.tumvt.testassets",
+  "version": "1.0.0",
+  "displayName": "Test Prefabs",
+  "description": "Self-contained package with Girl1, Male1, OldLady prefabs and dependencies.",
+  "unity": "2021.3",
+  "author": {
+    "name": "tumvt"
+  }
+}

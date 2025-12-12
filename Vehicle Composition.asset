@@ -24,7 +24,9 @@ MonoBehaviour:
   Bicycles:
   - {fileID: 8057256382253205560, guid: 34ccd41fe34feee46bda2addce5faa9e, type: 3}
   Persons:
-  - {fileID: 4416926081852918481, guid: 96c80afca5cbc074394f81b985310c58, type: 3}
+  - {fileID: 1195712427321159632, guid: 3c6f610cefa4cbe4a9a2ac5fb454c366, type: 3}
+  - {fileID: 7662718948025287071, guid: 48b4c45b54ee684438832c9639e9bbae, type: 3}
+  - {fileID: 3449401854714726484, guid: 75d6992c2e7cefc4185b04c3239d2edb, type: 3}
   Busses:
   - {fileID: 7193673960299363686, guid: 6985eddb08f59a2499cd85bbce49890a, type: 3}
   Taxis:
